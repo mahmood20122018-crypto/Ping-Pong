@@ -1047,8 +1047,8 @@ GameObject:
   m_Component:
   - component: {fileID: 1428134246}
   - component: {fileID: 1428134248}
-  - component: {fileID: 1428134247}
   - component: {fileID: 1428134249}
+  - component: {fileID: 1428134247}
   m_Layer: 5
   m_Name: Text (TMP)
   m_TagString: Untagged
@@ -1095,9 +1095,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: '10 : 10
-
-'
+  m_text: 
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -1188,9 +1186,8 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: df300702c77b4328b76387db82c80760, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::GameManager
-  paddle: {fileID: 0}
-  scoreText: {fileID: 0}
+  m_EditorClassIdentifier: Assembly-CSharp::ScoreUI
+  scoreText: {fileID: 1428134247}
 --- !u!1 &1573169619
 GameObject:
   m_ObjectHideFlags: 0
