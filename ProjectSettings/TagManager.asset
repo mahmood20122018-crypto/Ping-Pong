@@ -7,6 +7,7 @@ TagManager:
   - Paddle
   - RG
   - LG
+  - Wall
   layers:
   - Default
   - TransparentFX

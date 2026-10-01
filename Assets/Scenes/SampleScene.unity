@@ -299,7 +299,7 @@ Rigidbody2D:
   m_Interpolate: 0
   m_SleepingMode: 1
   m_CollisionDetection: 1
-  m_Constraints: 0
+  m_Constraints: 5
 --- !u!1 &190333235
 GameObject:
   m_ObjectHideFlags: 0
@@ -313,7 +313,7 @@ GameObject:
   - component: {fileID: 190333236}
   m_Layer: 0
   m_Name: Min Heigh Collider
-  m_TagString: Untagged
+  m_TagString: Wall
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -1322,8 +1322,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: df300702c77b4328b76387db82c80760, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ScoreUI
-  scoreText: {fileID: 1428134247}
-  _paddle: {fileID: 0}
 --- !u!1 &1573169619
 GameObject:
   m_ObjectHideFlags: 0
@@ -1494,12 +1492,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 91d938ac88a84b798a60f26a21700b4c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Ball
-  speed: 4
-  minHeight: -4.7
-  maxHeight: 4.7
-  _paddle: {fileID: 0}
-  _direction: {x: 0, y: 0}
-  _rb: {fileID: 0}
+  rb: {fileID: 0}
 --- !u!1 &1600582193
 GameObject:
   m_ObjectHideFlags: 0
@@ -1513,7 +1506,7 @@ GameObject:
   - component: {fileID: 1600582194}
   m_Layer: 0
   m_Name: Max Heigh Collider
-  m_TagString: Untagged
+  m_TagString: Wall
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
