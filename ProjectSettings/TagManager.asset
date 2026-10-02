@@ -4,10 +4,11 @@
 TagManager:
   serializedVersion: 3
   tags:
-  - Paddle
   - RG
   - LG
   - Wall
+  - P1
+  - P2
   layers:
   - Default
   - TransparentFX
